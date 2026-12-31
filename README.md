@@ -109,6 +109,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 
 - [financial-services](https://github.com/anthropics/financial-services) - Anthropic official skills and connectors pack for financial-services workflows.
 - [FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP) - 🇨🇳 Tushare + Binance finance MCP for Claude-style agents.
+- [CoinRebate](https://www.coinrebate.vip/en/developers) - CoinRebate compares trading fees, referral rebates and country availability across major crypto exchanges, with read-only MCP/API tools for AI agents.
 - [mcp-cn-a-stock](https://github.com/elsejj/mcp-cn-a-stock) - 🇨🇳 MCP server that exposes China A-share market data to LLMs.
 - [sec-edgar-mcp](https://github.com/stefanoamorelli/sec-edgar-mcp) - MCP server for browsing and querying SEC EDGAR filings.
 - [yahoo-finance-mcp](https://github.com/Alex2Yang97/yahoo-finance-mcp) - Yahoo Finance market data exposed over MCP.
